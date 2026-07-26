@@ -58,5 +58,6 @@ The goal of this project is to create a clean, modern, and easy-to-use student p
 
 ## 👩‍💻 Author
 
-Retshedisitswe Mokadi
-#rd year BSc Information Technology Student
+Retshedisitswe Mokadi. 
+
+3rd year BSc Information Technology Student
