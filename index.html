@@ -6,13 +6,13 @@
 
     <title>Student Hub</title>
 
-    <!-- Google Font -->
+    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-    <!-- CSS -->
+    
     <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -20,16 +20,16 @@
 
     <div class="container">
 
-        <div class="welcome-card">
+        <div class="welcome-card"id="welcomeCard">
 
             <h1>🎓 Student Hub</h1>
 
             <p class="tagline">
-                Your all-in-one university companion.
+                Your all-in-one university companion!
             </p>
 
             <p class="description">
-                Organize assignments, calculate marks, take notes, and stay productive throughout your semester.
+                Organize assignments, calculate marks, take notes, and stay on your A game this semester.
             </p>
 
             <button id="getStartedBtn">
@@ -38,7 +38,32 @@
 
         </div>
 
-    </div>
+        <div class="profile-card" id="profileCard">
 
+            <h2>Welcome! Let's create your profile</h2>
+
+            <p class="description">
+                Tell us a little about yourself.
+            </p>
+
+            <input type="text" id="name" placeholder="Enter your name">
+            <input type="text" id="university" placeholder="Enter your university (Optional)">
+            <input type="text" id="degree" placeholder="Enter your degree (Optional)">
+
+            <select id="year">
+                <option>Year of Study(Optional)</option>
+                <option>Year 1</option>
+                <option>Year 2</option>
+                <option>Year 3</option>
+                <option>Year 4</option>
+            </select>
+
+
+            <button id="continueBtn">
+                Continue
+            </button>
+
+    </div>
+<script src="js/app.js"></script>
 </body>
 </html>
